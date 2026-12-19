@@ -1,0 +1,6 @@
+scenario,direction,trials,passed,start_deg,limit_violations,stationary,mean_end_peak_deg
+nominal,1,100,100,73.31,0,100,0.13
+nominal,-1,100,0,-95.77,100,100,180.0
+friction_080,1,24,24,73.3,0,24,0.14
+mass_20g,1,24,24,73.32,0,24,0.13
+COM_1mm,1,24,24,73.31,0,24,0.91

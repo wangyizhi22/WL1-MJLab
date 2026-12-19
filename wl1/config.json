@@ -1,0 +1,23 @@
+{
+  "ppo": {
+    "learningRate": 0.0005,
+    "numStepsPerEnv": 48,
+    "clipParam": 0.2,
+    "numLearningEpochs": 5,
+    "numMiniBatches": 4,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "desiredKl": 0.01,
+    "maxGradNorm": 1
+  },
+  "network": {
+    "actorHiddenDims": [
+      64,
+      64
+    ],
+    "criticHiddenDims": [
+      128,
+      64
+    ]
+  }
+}

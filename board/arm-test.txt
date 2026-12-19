@@ -1,0 +1,2 @@
+Vectors 128 max abs error per physical output [7.4505806e-09 1.9073486e-06 1.1175871e-08 1.9073486e-06]
+PASS, also rejected NaN, infinity, out-of-bounds. Inference only, no peripheral simulation.

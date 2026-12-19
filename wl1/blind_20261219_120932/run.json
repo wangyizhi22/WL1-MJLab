@@ -1,0 +1,11 @@
+{
+  "out": "blind_20261219_120932",
+  "init": "blind_20261219_113157/actor_192.pt",
+  "envs": 1024,
+  "updates": 768,
+  "seed": 458,
+  "mjlab": true,
+  "stairs": true,
+  "live": true,
+  "focus": true
+}

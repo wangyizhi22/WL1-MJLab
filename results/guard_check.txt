@@ -1,0 +1,2 @@
+dynamic False pass 100 peak angle 33.798655524195716 late speed 0.004572192977873727 rearward travel 0.3165186420666802 limit 0
+dynamic True pass 99 peak angle 25.571879514045428 late speed 0.004528860968584553 rearward travel 0.15551811925304682 limit 1

@@ -1,0 +1,10 @@
+{
+  "out": "blind_20261219_113157",
+  "init": "stairs.pt",
+  "envs": 1024,
+  "updates": 1024,
+  "seed": 42,
+  "mjlab": true,
+  "stairs": true,
+  "live": true
+}
