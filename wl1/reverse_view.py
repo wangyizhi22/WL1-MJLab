@@ -1,9 +1,9 @@
 from arena import *
 import time,sys,subprocess,tkinter as tk,traceback,json
 from PIL import ImageTk
-focus='--focus' in sys.argv
+brace_mode='--brace' in sys.argv
 root=tk.Tk()
-root.title('WL1  ·  反转起身专项 · 训练至平衡接管 · 36 台轮腿机器人  |  训练记录与实时观察')
+root.title('WL1  ·  36 台轮腿机器人  |  '+('完全后倒专项' if brace_mode else '反转起身专项'))
 bg='#101b26'
 mint='#69ebc7'
 white='#eaf3ff'
@@ -54,8 +54,8 @@ status=label(bar,'正在加载模型',10,'#ffcc75')
 status.pack(side='right')
 root.update()
 arena=Arena(width,height)
-folder=Path('reverse')
-updates=320
+folder=Path('brace/ppo' if brace_mode else 'reverse')
+updates=192 if brace_mode else 320
 def close():
     if stream:stream.close()
     arena.close()
@@ -66,7 +66,7 @@ def tick():
     global last,pos,stream
     try:
         f=folder/'view.bin'
-        state=None if f.stat().st_size//SIZE < updates*16 and time.time()-f.stat().st_mtime<10 else 0
+        state=None if f.exists() and f.stat().st_size//SIZE < updates*16 and time.time()-f.stat().st_mtime<10 else 0
         total=f.stat().st_size//SIZE if f.exists() else 0
         if state not in [None,0]:
             status.config(text='训练中断')
@@ -87,8 +87,8 @@ def tick():
                 im=ImageTk.PhotoImage(arena.draw(raw,mode))
                 canvas.config(image=im)
                 canvas.image=im
-                task='后倾与倒地 · 反转收腿'
-                stats.config(text=f'第 {int(it)} / {updates} 轮    ·    {int(s)*1024:,} 步    ·    {task}    ·    平均奖励 {reward:.2f}    ·    本轮到达接管角度 {int(cross)} 次')
+                task='完全后倒 · 左右独立撑地' if brace_mode else '后倾与倒地 · 反转收腿'
+                stats.config(text=f'第 {int(it)} / {updates} 轮    ·    {int(s)*1024:,} 步    ·    {task}    ·    平均奖励 {reward:.2f}    ·    本轮达到目标角度 {int(cross)} 次')
                 last=pos
             status.config(text='画面暂停' if pause else '●  正在训练' if state is None else '训练记录回放')
     except Exception:
