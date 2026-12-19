@@ -21,7 +21,7 @@ cd wl1
 ..\.venv\Scripts\python.exe focus_test.py retest.csv blind_20261219_120932/actor_128.pt
 ```
 
-把结果与 [focus_early.csv](results/focus_early.csv) 的最后一行比较。下表使用同一专项策略，分开列出不同测试条件。
+把结果与 [focus_early.csv](results/focus_early.csv) 中以 `blind_20261219_120932/actor_128.pt` 开头的行比较。下表使用同一专项策略，分开列出不同测试条件。
 
 | 测试 | 结果 | 条件 |
 |---|---:|---|
