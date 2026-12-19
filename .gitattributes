@@ -5,3 +5,6 @@
 *.onnx binary
 *.mp4 binary
 *.png binary
+*.zip binary
+*.xlsx binary
+*.pdf binary

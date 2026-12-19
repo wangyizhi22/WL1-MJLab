@@ -2,11 +2,17 @@
 
 用 MuJoCo 和 MJLab 训练低成本 WL1 轮腿机器人，研究它在没有台阶位置输入时能走多高，以及摔倒后能否恢复平衡。仓库包含 PPO 训练、36 台机器人实时观察、策略权重、测试数据和 STM32F411 旁路推理代码。
 
-[观看 27 秒仿真视频](docs/WL1-Blind.mp4) · [专项训练权重](wl1/blind_20261219_120932/actor_128.pt) · [评测数据](results/) · [STM32 说明](board/README.md)
+[硬件设计与打板说明](hardware/) · [观看 27 秒仿真视频](docs/WL1-Blind.mp4) · [专项训练权重](wl1/blind_20261219_120932/actor_128.pt) · [评测数据](results/) · [STM32 说明](board/README.md)
 
 ![第一批第 192 轮策略在仿真中上 10 mm 台阶](docs/preview.png)
 
 > **当前阶段为仿真和板端计算验证。** 还没有用强化学习控制实车。视频最后的扶正实验增加了假设的后撑，原版完全后倒后仍无法自主起身。
+
+## 复刻原版硬件
+
+[PCB 打板包](hardware/Gerber_PCB_wheeled-legged_Robot-WL1.zip) · [原理图 PDF](hardware/wheeled-legged_Robot-WL1-schematics.pdf) · [原版 BOM](hardware/BOM.xlsx) · [接口与上电检查](hardware/README.md)
+
+原版主板为 70 × 54 mm 双层直插底板。下单时选成品模块，尤其要区分 F411 最小系统板与裸芯片。首次上电前请核对 U4 极性、舵机电压和 TB6612 的 STBY 电平。
 
 ## 跑一次评测
 
