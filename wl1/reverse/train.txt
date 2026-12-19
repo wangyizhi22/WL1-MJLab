@@ -1,0 +1,68 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 13.4, Driver 13.4
+   Devices:
+     "cpu"      : "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5070" (12 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     [local cache path omitted]
+Module mujoco_warp._src.smooth dc1b382 load on device 'cuda:0' took 3.01 ms  (cached)
+Module _nxn_broadphase__locals__kernel_74dc4ffa 74dc4ff load on device 'cuda:0' took 1.01 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_b72e1cf1 b72e1cf load on device 'cuda:0' took 1175.58 ms  (compiled)
+Module mujoco_warp._src.constraint 2b38585 load on device 'cuda:0' took 4.97 ms  (cached)
+Module _equality_connect__locals__kernel_6e64e499 6e64e49 load on device 'cuda:0' took 1.20 ms  (cached)
+Module _friction_dof__locals__kernel_e2a010cc e2a010c load on device 'cuda:0' took 1.01 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_cc85b6cf cc85b6c load on device 'cuda:0' took 0.94 ms  (cached)
+Module _efc_contact_init__locals__kernel_5800d399 5800d39 load on device 'cuda:0' took 1.04 ms  (cached)
+Module _efc_contact_jac_dense__locals__kernel_ebdd7c0d 3d6ca59 load on device 'cuda:0' took 1.26 ms  (cached)
+Module _efc_contact_update__locals__kernel_ff214906 ff21490 load on device 'cuda:0' took 0.98 ms  (cached)
+Module mujoco_warp._src.sensor 641949e load on device 'cuda:0' took 1.93 ms  (cached)
+Module mujoco_warp._src.forward 2fee11a load on device 'cuda:0' took 1.25 ms  (cached)
+Module mujoco_warp._src.passive 25eeb32 load on device 'cuda:0' took 1.57 ms  (cached)
+Module mujoco_warp._src.forward 9a3393a load on device 'cuda:0' took 1.14 ms  (cached)
+Module _qfrc_smooth__locals__kernel_40533145 4053314 load on device 'cuda:0' took 0.87 ms  (cached)
+Module mujoco_warp._src.support 8bc0e8f load on device 'cuda:0' took 0.89 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_545e26a9 411f860 load on device 'cuda:0' took 1.59 ms  (cached)
+Module _solve_init_dof__locals__kernel_e3523f1a e3523f1 load on device 'cuda:0' took 0.82 ms  (cached)
+Module mujoco_warp._src.solver f142b2a load on device 'cuda:0' took 1.59 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_fce8127a fce8127 load on device 'cuda:0' took 0.96 ms  (cached)
+Module mul_m_kernel__locals___mul_m_69bcea90 69bcea9 load on device 'cuda:0' took 0.93 ms  (cached)
+Module _update_constraint_efc__locals__kernel_cdedd167 cdedd16 load on device 'cuda:0' took 0.87 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_35484f5a 35484f5 load on device 'cuda:0' took 1.07 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_0f3c911a 0f3c911 load on device 'cuda:0' took 0.93 ms  (cached)
+Module _update_gradient_grad__locals__kernel_3acc6950 3acc695 load on device 'cuda:0' took 0.83 ms  (cached)
+Module _update_gradient_JTDAJ_dense_tiled__locals__kernel_1da9c4b8 5c92a20 load on device 'cuda:0' took 1.40 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_321ab2c8 10de6d7 load on device 'cuda:0' took 1.62 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_887567fe 45c92c4 load on device 'cuda:0' took 1.45 ms  (cached)
+Module _update_constraint_efc__locals__kernel_084fc452 084fc45 load on device 'cuda:0' took 1.08 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_dense__locals__kernel_e17d09a8 e17d09a load on device 'cuda:0' took 0.95 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_65198cf9 65198cf load on device 'cuda:0' took 0.84 ms  (cached)
+Module _update_gradient_grad__locals__kernel_42e0450c 42e0450 load on device 'cuda:0' took 0.81 ms  (cached)
+Module _update_gradient_cholesky__locals__kernel_bda653c7 cad718d load on device 'cuda:0' took 1.70 ms  (cached)
+Module mujoco_warp._src.derivative 5fb07bb load on device 'cuda:0' took 1.23 ms  (cached)
+Module _next_time_builder__locals___next_time_6d2a2654 6d2a265 load on device 'cuda:0' took 0.96 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_a6ffec33 a6ffec3 load on device 'cuda:0' took 0.96 ms  (cached)
+Module reset_data__locals__reset_M_976c4b5e 976c4b5 load on device 'cuda:0' took 0.86 ms  (cached)
+Module reset_data__locals__reset_mocap_cfa5b7b4 cfa5b7b load on device 'cuda:0' took 0.88 ms  (cached)
+Module reset_data__locals__reset_contact_f166f9e1 f166f9e load on device 'cuda:0' took 0.90 ms  (cached)
+Module reset_data__locals__reset_sleep_08997d5f 08997d5 load on device 'cuda:0' took 0.84 ms  (cached)
+Module reset_data__locals__reset_nworld_9aa3e2d4 9aa3e2d load on device 'cuda:0' took 0.98 ms  (cached)
+16 786432 0.024994 296 0 1170 584 0.00442 5.75
+32 1572864 0.057562 294 0 1207 668 0.00111 9.07
+48 2359296 0.064835 304 0 1162 669 0.00407 12.3
+64 3145728 0.058027 314 0 1136 641 0.00207 15.48
+80 3932160 0.070752 278 0 1138 675 0.00427 18.72
+96 4718592 0.080749 279 0 1170 707 0.00402 22.24
+112 5505024 0.061845 289 0 1163 660 0.00214 25.95
+128 6291456 0.077119 299 0 1194 706 0.00296 29.5
+144 7077888 0.082761 303 0 1191 715 0.00676 32.97
+160 7864320 0.075009 285 0 1146 684 0.00232 36.49
+176 8650752 0.087346 310 0 1185 727 0.00104 39.92
+192 9437184 0.069155 292 0 1145 668 0.00229 43.3
+208 10223616 0.104807 296 0 1233 787 0.00659 46.99
+224 11010048 0.08998 332 0 1176 726 0.00312 50.64
+240 11796480 0.100411 264 0 1236 784 0.00314 54.24
+256 12582912 0.091283 320 0 1149 721 0.00518 57.8
+272 13369344 0.111223 274 0 1241 806 0.00624 61.32
+288 14155776 0.088752 309 0 1163 717 0.00685 65.18
+304 14942208 0.08006 297 0 1148 692 0.00695 69.21
+320 15728640 0.101764 302 0 1196 765 0.00341 73.2

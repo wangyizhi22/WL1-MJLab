@@ -8,3 +8,4 @@
 *.zip binary
 *.xlsx binary
 *.pdf binary
+*.bin binary

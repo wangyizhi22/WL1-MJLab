@@ -8,6 +8,12 @@
 
 > **当前阶段为仿真和板端计算验证。** 还没有用强化学习控制实车。视频最后的扶正实验增加了假设的后撑，原版完全后倒后仍无法自主起身。
 
+## 反转收腿与后倒自救
+
+[观看对比视频](docs/WL1-Reverse.mp4) · [训练方法和局限](docs/reverse.md) · [第 64 轮策略](wl1/reverse/kick_064.pt) · [全部保存点、轨迹与评测](wl1/reverse/)
+
+后倾 40° 立即介入时，反转收腿后交回平衡策略，独立仿真通过 99/100。已经后倒并静止时通过 0/100。前者需要约一米的后退空间，对接管延迟和电机能力敏感。
+
 ## 复刻原版硬件
 
 [PCB 打板包](hardware/Gerber_PCB_wheeled-legged_Robot-WL1.zip) · [原理图 PDF](hardware/wheeled-legged_Robot-WL1-schematics.pdf) · [原版 BOM](hardware/BOM.xlsx) · [接口与上电检查](hardware/README.md)
